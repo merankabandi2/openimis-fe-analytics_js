@@ -53,7 +53,6 @@ import TableWidget from '../components/widgets/TableWidget';
 const ResponsiveGridLayout = WidthProvider(Responsive);
 
 const StyledAnalyticsDashboardPage = styled('div')(({ theme }) => ({
-  display: 'contents',
 
   '& .AnalyticsDashboardPage-root': {
     padding: theme.spacing(3),

@@ -23,7 +23,6 @@ import { DEFAULT_PAGE_SIZE, ROWS_PER_PAGE_OPTIONS, RIGHT_ANALYTICS_EXPORT } from
 import { hasRight, localiseError, pageArgs } from '../utils/analytics';
 
 const StyledExportHistoryPage = styled('div')(({ theme }) => ({
-  display: 'contents',
 
   '& .ExportHistoryPage-root': {
     margin: theme.spacing(3),

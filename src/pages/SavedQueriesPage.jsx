@@ -48,7 +48,6 @@ import {
 } from '../utils/analytics';
 
 const StyledSavedQueriesPage = styled('div')(({ theme }) => ({
-  display: 'contents',
 
   '& .SavedQueriesPage-root': {
     margin: theme.spacing(3),

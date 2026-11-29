@@ -28,7 +28,6 @@ import {
 } from '../utils/analytics';
 
 const StyledQueryBuilderPage = styled('div')(({ theme }) => ({
-  display: 'contents',
 
   '& .QueryBuilderPage-page': {
     margin: theme.spacing(3),
