@@ -55,7 +55,7 @@ const ResponsiveGridLayout = WidthProvider(Responsive);
 const StyledAnalyticsDashboardPage = styled('div')(({ theme }) => ({
 
   '& .AnalyticsDashboardPage-root': {
-    padding: theme.spacing(3),
+    padding: 0,
     height: '100vh',
     overflow: 'auto',
   },
