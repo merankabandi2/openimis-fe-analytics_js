@@ -25,7 +25,7 @@ import { hasRight, localiseError, pageArgs } from '../utils/analytics';
 const StyledExportHistoryPage = styled('div')(({ theme }) => ({
 
   '& .ExportHistoryPage-root': {
-    margin: theme.spacing(3),
+    margin: 0,
   },
 
   '& .ExportHistoryPage-header': {

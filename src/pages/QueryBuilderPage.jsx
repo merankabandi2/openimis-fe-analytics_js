@@ -30,7 +30,7 @@ import {
 const StyledQueryBuilderPage = styled('div')(({ theme }) => ({
 
   '& .QueryBuilderPage-page': {
-    margin: theme.spacing(3),
+    margin: 0,
   },
 
   '& .QueryBuilderPage-fab': {

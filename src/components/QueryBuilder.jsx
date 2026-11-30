@@ -40,7 +40,7 @@ const StyledQueryBuilder = styled('div')(({ theme }) => ({
   display: 'contents',
 
   '& .QueryBuilder-root': {
-    padding: theme.spacing(2),
+    padding: 0,
   },
 
   '& .QueryBuilder-section': {

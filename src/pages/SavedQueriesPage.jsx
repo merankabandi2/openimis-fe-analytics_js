@@ -50,7 +50,7 @@ import {
 const StyledSavedQueriesPage = styled('div')(({ theme }) => ({
 
   '& .SavedQueriesPage-root': {
-    margin: theme.spacing(3),
+    margin: 0,
   },
 
   '& .SavedQueriesPage-header': {
